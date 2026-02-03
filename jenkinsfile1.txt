@@ -1,0 +1,1 @@
+this is class for jenkins ,it is used to created free style project and helps in automation and has diff features astiggers and many more 
